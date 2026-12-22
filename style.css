@@ -1,0 +1,13 @@
+body {
+    background-color : lavender;
+    font-family : Arial, sans-serif;
+    text-align : center;
+}
+h1{
+    color: purple;
+    font-size: 40px;
+}
+p{
+    color: #444444;
+    font-size: 18px;
+}
